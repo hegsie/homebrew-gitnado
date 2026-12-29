@@ -1,8 +1,8 @@
 # Rendered by .github/workflows/publish-packages.yml on each release and
 # pushed to the hegsie/homebrew-gitnado tap as Casks/gitnado.rb.
 cask "gitnado" do
-  version "1.3.0"
-  sha256 "a290255f7c61ed97e403f6274d33fa76ee7e35d7e0432c61bf754688ce0c72e4"
+  version "1.3.1"
+  sha256 "63b83e12a7679aae5a31289c09cd96a1f4fad0af7fa88c522f0ac7d475590f12"
 
   url "https://github.com/hegsie/gitnado/releases/download/v#{version}/Gitnado_#{version}_aarch64.dmg"
   name "Gitnado"
